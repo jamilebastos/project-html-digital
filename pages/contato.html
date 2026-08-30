@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Lumiere Cosmetic</h1>
+            <ul type="none">
+                <li>
+                    <a href="../index.html">Home</a>
+                </li>
+                <li>
+                    <a href="../pages/sobre.html">Sobre</a>
+                </li>
+                <li>
+                    <a href="../pages/contato.html">Contato</a>
+                </li>
+                <li>
+                    <a href="../pages/produtos.html">Produtos</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Contato</h2>
+        <p>Deseja fazer pedidos ou tirar dúvidas? Preeche o formulario abaixo.</p>
+        <form>
+           <fieldset>
+            <legend>Dados pessoais</legend>
+            <label for="ipt-nome">Nome completo</label>
+            <input type="text" 
+                   id="ipt-nome" 
+                   name="nome">
+            <br>
+            <br>
+            <label for="">E-mail</label>
+            <input type="text"
+                    id="ipt-Email"
+                    name="email">
+            <br>
+            <br>
+            <label for="ipt-telefone">Telefone</label>
+            <input type="text"
+                    id="ipt-telefone"
+                    name="telefone">
+           </fieldset>
+           <fieldset>
+            <legend>Motivo do contato</legend>
+            <input type="radio"
+                    name="motivo"
+                    value="duvida"> Duvida sobre o pedido
+            <br>
+            <br>
+            <input type="radio"
+                    name="motivo"
+                    value="pedido"> Pedido
+            <br>
+            <br>
+            <input type="radio"
+                    name="motivo"
+                    value="reclamaçao"> Reclamação
+            <br>
+            <br>
+            <input type="radio"
+                    name="motivo"
+                    value="outros"> Outros
+           </fieldset>
+           <fieldset>
+            <legend>Produtos de interesse</legend>
+            <input type="radio"
+                    name="produto"
+                    value="maquiagem"> Maquiagem
+            <br>
+            <br>
+            <input type="radio"
+                    name="produto"
+                    value="skincare"> Skincare
+            <br>
+            <br>
+            <input type="radio"
+                    name="produto"
+                    value="capilar"> Cuidados capilares    
+            <br>
+            <br>
+            <input type="radio"
+                    name="produto"
+                    value="none"> Não tenho produto específico        
+           </fieldset>
+           <button>Enviar</button>
+        </form>
+    </main>
+
+
+</body>
+</html>
